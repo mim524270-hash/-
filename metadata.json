@@ -1,0 +1,8 @@
+{
+  "name": " جدة بلس | Jeddah Plus",
+  "description": "دليل سياحي تفاعلي يختصر أجمل معالم جدة ويسهل وصول السياح إلى أفضل الوجهات البحرية، التراثية، والثقافية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
